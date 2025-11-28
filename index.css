@@ -1,0 +1,31 @@
+/* Light mode */
+.app.light {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.paper.light {
+  background: #f0f0f0;
+  padding: 20px;
+  margin: 20px;
+}
+
+/* Dark mode */
+.app.dark {
+  background-color: #1e1e1e;
+  color: #ffffff;
+}
+
+.paper.dark {
+  background: #333333;
+  padding: 20px;
+  margin: 20px;
+}
+
+/* Button styling */
+button {
+  padding: 10px 20px;
+  margin: 20px 0;
+  cursor: pointer;
+  font-size: 16px;
+}
